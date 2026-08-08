@@ -1,0 +1,84 @@
+name: Bug report
+description: Report a reproducible problem in Medieval Merchant Simulator
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve the game. Please provide enough detail to reproduce the problem.
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: Shown in the game header or changelog, for example v0.65.
+      placeholder: v0.65
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Game area
+      options:
+        - Combat
+        - Travel and caravans
+        - NPCs, companions and family
+        - Headquarters and rooms
+        - City workshops
+        - Market, economy and banks
+        - Scriptorium and recipes
+        - Saving and loading
+        - Mobile interface
+        - Translation
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and operating system
+      placeholder: iPhone 15 Pro Max / iOS 19, or laptop / Ubuntu with GNOME 125%
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and display size
+      placeholder: Chrome 140, 1920×1200, display scale 125%
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Describe the visible result and any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open...
+        2. Select...
+        3. Press...
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Screenshot, video, or save file
+      description: Drag files here. A save file is especially useful for progress, equipment, workshop, combat, and travel bugs.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I checked that the attached files do not contain passwords, tokens, email addresses, or other sensitive information.
+          required: true

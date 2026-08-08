@@ -1,0 +1,39 @@
+name: Gameplay or interface suggestion
+description: Suggest a focused improvement to Medieval Merchant Simulator
+title: "[Suggestion]: "
+labels: ["suggestion", "needs-triage"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Game area
+      options:
+        - Combat
+        - Travel and caravans
+        - NPCs, companions and family
+        - Headquarters and rooms
+        - City workshops
+        - Market, economy and banks
+        - Scriptorium and recipes
+        - Mobile interface
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Explain what is difficult, unclear, repetitive, or missing now.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the smallest useful version of the improvement.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context or screenshots
